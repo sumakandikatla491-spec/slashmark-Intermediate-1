@@ -1,0 +1,6 @@
+Feature	Description
+Customer demographics	Age, gender, senior citizen, etc.
+Service usage	Phone, Internet, streaming, tech support
+Contract & billing info	Contract type, monthly/total charges
+Target variable	Churn (Yes/No)
+Split availability (Hugging Face)	Pre-separated train/validation/test sets
